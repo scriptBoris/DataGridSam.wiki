@@ -26,4 +26,5 @@ Column with images
 </ContentPage>
 ```
 Result:
+![32](https://github.com/scriptBoris/DataGridSam/blob/master/Screenshots/Screenshot_20191118-171142.jpg)
 ![Repo_List](Screenshots/Screenshot_20191118-171142.jpg)
