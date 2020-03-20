@@ -1,4 +1,4 @@
-## Column with images
+## XAML Code
 ```xml
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
@@ -48,4 +48,5 @@
     </StackLayout>
 </ContentPage>
 ```
+## Result
 ![1](https://github.com/scriptBoris/DataGridSam/blob/master/Screenshots/Screenshot.png)
