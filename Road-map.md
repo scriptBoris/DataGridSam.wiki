@@ -1,4 +1,5 @@
 1. Add multi selection
+1. Add support ValueConverters for columns
 1. Add support iOS platform
 1. Add support interactive Xamarin.Forms elements in cells
 1. Add compatibility with external ScrollView
