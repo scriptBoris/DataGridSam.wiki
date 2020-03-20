@@ -6,4 +6,8 @@ Pages:
 
 * [Road map](https://github.com/scriptBoris/DataGridSam/wiki/Road-map)
 
-* [Book of recipes](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes)
+
+Recipies:
+
+* [Images cell](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Images-cells)
+* [Triggers](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Triggers)
