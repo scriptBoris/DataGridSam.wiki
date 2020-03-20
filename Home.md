@@ -9,3 +9,4 @@ Welcome to the DataGridSam wiki!
 * [Images cell](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Images-cells)
 * [Triggers](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Triggers)
 * [Embedded objects](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Embedded-objects)
+* [Auto calculated numbers](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Auto-calculated-numbers)
