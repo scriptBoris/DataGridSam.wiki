@@ -8,3 +8,4 @@ Welcome to the DataGridSam wiki!
 ### Recipes
 * [Images cell](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Images-cells)
 * [Triggers](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Triggers)
+* [Embedded objects](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Embedded-objects)
