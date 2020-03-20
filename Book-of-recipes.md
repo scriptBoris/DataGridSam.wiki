@@ -25,8 +25,10 @@
     </StackLayout>
 </ContentPage>
 ```
-Result:
-![32](https://github.com/scriptBoris/DataGridSam/blob/master/Screenshots/ImagesDemo/droid.png)
+![1](https://github.com/scriptBoris/DataGridSam/blob/master/Screenshots/ImagesDemo/droid.png)
+![2](https://github.com/scriptBoris/DataGridSam/blob/master/Screenshots/ImagesDemo/uwp.png)
+
+
 
 # Auto calc numbers
 ```xml
