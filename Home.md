@@ -1,13 +1,10 @@
 Welcome to the DataGridSam wiki!
 
-Pages:
-
+### Pages
 * [Known issues](https://github.com/scriptBoris/DataGridSam/wiki/Known-issues)
-
 * [Road map](https://github.com/scriptBoris/DataGridSam/wiki/Road-map)
 
 
-Recipies:
-
+### Recipes
 * [Images cell](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Images-cells)
 * [Triggers](https://github.com/scriptBoris/DataGridSam/wiki/Book-of-recipes:-Triggers)
